@@ -1,0 +1,73 @@
+# ===========================
+# Dependencies
+# ===========================
+node_modules/
+.pnpm-store/
+
+# ===========================
+# Build Output
+# ===========================
+dist/
+build/
+.vite/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.*.local
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Logs
+# ===========================
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# Lock files (optional - keep if team uses same package manager)
+# ===========================
+# pnpm-lock.yaml  ← uncomment to exclude lock file
+# package-lock.json
+
+# ===========================
+# Coverage & Testing
+# ===========================
+coverage/
+.nyc_output/
+
+# ===========================
+# Vite
+# ===========================
+*.local
+
+# ===========================
+# Supabase
+# ===========================
+.supabase/
+
+# ===========================
+# Misc large/generated files
+# ===========================
+*.tgz
+*.zip
+.cache/
